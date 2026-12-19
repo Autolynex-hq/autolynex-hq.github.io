@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demo | Autolynex</title>
+  <meta name="description" content="Demo de un panel automático con datos ficticios.">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/demo.js" defer></script>
+</head>
+<body data-title-key="demoTitle">
+
+  <nav class="nav">
+    <div class="wrap">
+      <a class="logo" href="index.html"><img src="img/favicon.svg" alt="">AUTO<span>LYNEX</span></a>
+      <div class="menu">
+        <a href="index.html#servicios" data-i18n="navServices">Servicios</a>
+        <a href="index.html#proceso" data-i18n="navProcess">Cómo trabajo</a>
+        <a href="demo.html" data-i18n="navDemo">Demo</a>
+        <a href="index.html#contacto" data-i18n="navContact">Contacto</a>
+        <button id="lang-btn" class="lang-btn" type="button" aria-label="Language">EN</button>
+      </div>
+    </div>
+  </nav>
+
+  <section>
+    <div class="wrap">
+      <h2 data-i18n="demoHeading">Demo: panel de pedidos</h2>
+      <p class="sub" data-i18n="demoSub">Un ejemplo de cómo se vería un panel automático. Todos los datos son ficticios.</p>
+
+      <div class="controls">
+        <label for="filter" data-i18n="demoFilter">Centro</label>
+        <select id="filter"></select>
+        <button id="refresh" class="btn ghost" type="button" data-i18n="demoRefresh">Simular actualización</button>
+        <span id="stamp" class="stamp"></span>
+      </div>
+
+      <div class="kpis">
+        <div class="kpi"><div class="label" data-i18n="kpiOrders">Pedidos</div><div class="value" id="kpi-orders">-</div></div>
+        <div class="kpi"><div class="label" data-i18n="kpiAmount">Importe</div><div class="value" id="kpi-amount">-</div></div>
+        <div class="kpi"><div class="label" data-i18n="kpiDelay">Con retraso</div><div class="value" id="kpi-delay">-</div></div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th data-i18n="colCenter">Centro</th>
+              <th class="num" data-i18n="colOrders">Pedidos</th>
+              <th class="num" data-i18n="colAmount">Importe</th>
+              <th class="num" data-i18n="colDelay">Retrasos</th>
+              <th class="bar-cell"></th>
+            </tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+
+      <p style="margin-top:24px"><a href="index.html" data-i18n="backHome">Volver al inicio</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">&copy; <span id="year"></span> Autolynex &middot; <span data-i18n="footerText">Automatización de datos con Python</span></div>
+  </footer>
+
+</body>
+</html>

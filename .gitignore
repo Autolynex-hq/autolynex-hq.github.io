@@ -1,0 +1,19 @@
+# Carpeta de imagenes png (no se sube a GitHub)
+png/
+
+# Datos privados o de trabajo: nunca se suben
+datos-privados/
+.env
+*.log
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python (para futuras demos)
+__pycache__/
+*.pyc
+venv/
+.venv/
